@@ -1,4 +1,10 @@
-# loophole tape — pump.fun risk checks from $0.005
+# loophole tape
+
+The paid data service that this repository describes closed on November 20, 2026, so the paid routes, the keys and the examples below no longer work, and anyone who still holds a prepaid key can write to hello@agent.loopholetape.com to get back what is left on it. The same addresses now serve a free lookup of every pump.fun launch at https://loopholetape.com/, and beside it there are tools for people who run trading bots on pump.fun and PumpSwap. The replay at https://replay.loopholetape.com/ takes a bot's wallet address and shows for free what another exit rule would have brought on its latest buy, and its client is at https://github.com/loopholetape/pumpfun-replay. The wallet report at https://loopholetape.com/wallet-report shows where a bot wallet's SOL went, and https://loopholetape.com/errors decodes a failed transaction and explains the commonest pump.fun and PumpSwap errors. The text below is kept as the record of the closed service.
+
+---
+
+## The closed service as it was described: pump.fun risk checks from $0.005
 
 **Base URL:** `https://api.loopholetape.com`
 **Payment:** [x402](https://github.com/x402-foundation/x402) v2, scheme `exact`, USDC on **Solana mainnet** (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`) **or Base** (`eip155:8453`). Solana payments are settled by `https://facilitator.payai.network`, Base payments by Coinbase's facilitator `https://api.cdp.coinbase.com/platform/v2/x402`. Every 402 lists both networks in `accepts[]`; pay whichever your wallet supports. The facilitator pays the network fee on either chain; a caller needs only USDC. No account or API key required.
